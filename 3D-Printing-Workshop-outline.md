@@ -10,4 +10,6 @@ TA: Jack
 | PLA | |
 |-----| ----- |
 | Glass transition | 60c |
-| Printing temperature | 190-210 | 
+| Printing temperature | 190-210c |
+| Strength & Temp properties | |
+| Degrades in sun (UV light) | | 
