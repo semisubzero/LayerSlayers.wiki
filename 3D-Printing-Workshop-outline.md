@@ -2,8 +2,9 @@
 
 TA: Jack
 * Clean bed before use
-* Common mistakes
-* Never download and print gcode
+* Use holes on filament spool to avoid tangling
+* Always make sure first layer is successful before leaving printer unattended
+* NEVER download and print gcode. Slice!
 
 # Basic filament properties
 
@@ -13,3 +14,5 @@ TA: Jack
 | Printing temperature | 190-210c |
 | Strength & Temp properties | |
 | Degrades in sun (UV light) | | 
+
+
