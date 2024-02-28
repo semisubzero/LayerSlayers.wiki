@@ -47,4 +47,9 @@ https://clevercreations.org/what-is-strongest-infill-pattern-cura-prusa/
 
 ## Print time
 
-
+* Layer height - Example prints
+* Infill density - Example prints
+* Infill pattern - Example prints
+* Less/No supports
+* Less surface area (Walls take longer than infill)
+* Speed (Limited by volumetric flow, May produce worse quality)
