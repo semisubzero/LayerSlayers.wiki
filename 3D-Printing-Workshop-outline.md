@@ -1,4 +1,4 @@
-# Basic Printer Use
+## Basic Printer Use
 
 TA: Jack
 * Clean bed before use
@@ -6,7 +6,7 @@ TA: Jack
 * Always make sure first layer is successful before leaving printer unattended
 * NEVER download and print gcode. Slice!
 
-# Basic filament properties
+## Basic filament properties
 
 | PLA | |
 |-----| ----- |
@@ -15,7 +15,7 @@ TA: Jack
 | Strength & Temp properties | |
 | Degrades in sun (UV light) | | 
 
-# Basic Slicer
+## Basic Slicer
 
 * Using tool bar
 * Important settings
@@ -23,7 +23,7 @@ TA: Jack
 * Legend
 * settings tabs & difficulty
 
-# Orientation & Supports
+## Orientation & Supports
 
 When to use? - Example print with various overhang angles
 * Overhangs, Bridging
@@ -36,10 +36,10 @@ When to use? - Example print with various overhang angles
 * Spheres are one of the hardest shapes to print
 https://all3dp.com/2/3d-printing-supports-guide-all-you-need-to-know/
 
-# Infill
+## Infill
 
-# Strength
+## Strength
 
-# Print time
+## Print time
 
 
