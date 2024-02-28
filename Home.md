@@ -1,9 +1,9 @@
 Welcome to the LayerSlayers wiki! Below you will find the main table of contents
 
-#Maintenance and Repair
+# Maintenance and Repair
 
-#Filament
+# Filament
 
-#Printing Help
+# Printing Help
 
-#Firmware
+# Firmware
