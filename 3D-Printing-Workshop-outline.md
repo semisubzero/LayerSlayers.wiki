@@ -7,4 +7,7 @@ TA: Jack
 
 # Basic filament properties
 
-* Glass transition: 60c
+| PLA |
+|-----|
+| Glass transition: 60c |
+| Printing temperature 190-210 | 
