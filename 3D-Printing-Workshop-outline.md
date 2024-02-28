@@ -38,6 +38,11 @@ https://all3dp.com/2/3d-printing-supports-guide-all-you-need-to-know/
 
 ## Infill
 
+* Types and pros/cons - Examples of various infill patterns
+* Force direction
+* Force type (Tensile, shear, compressive)
+https://clevercreations.org/what-is-strongest-infill-pattern-cura-prusa/
+
 ## Strength
 
 ## Print time
