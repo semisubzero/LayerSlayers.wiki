@@ -36,6 +36,10 @@ When to use? - Example print with various overhang angles
 * Spheres are one of the hardest shapes to print
 https://all3dp.com/2/3d-printing-supports-guide-all-you-need-to-know/
 
-# 
+# Infill
+
+# Strength
+
+# Print time
 
 
