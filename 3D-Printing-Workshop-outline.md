@@ -15,4 +15,27 @@ TA: Jack
 | Strength & Temp properties | |
 | Degrades in sun (UV light) | | 
 
+# Basic Slicer
+
+* Using tool bar
+* Important settings
+* Solid vs Layer view
+* Legend
+* settings tabs & difficulty
+
+# Orientation & Supports
+
+When to use? - Example print with various overhang angles
+* Overhangs, Bridging
+* Printing with slower speeds
+* Small area touching bed
+* Support patterns
+* Experimental (Tree supports)
+* When to modify model?
+* Can easily be split and combined later
+* Spheres are one of the hardest shapes to print
+https://all3dp.com/2/3d-printing-supports-guide-all-you-need-to-know/
+
+# 
+
 
