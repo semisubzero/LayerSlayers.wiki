@@ -45,6 +45,11 @@ https://clevercreations.org/what-is-strongest-infill-pattern-cura-prusa/
 
 ## Strength
 
+* Walls
+* Infill
+* Infill type
+* Temperature & Layers
+
 ## Print time
 
 * Layer height - Example prints
