@@ -1,1 +1,1 @@
-Table of contents for student view
+[1. How do I use a printer?](https://github.com/semisubzero/LayerSlayers/wiki/How-do-I-use-a-printer)
