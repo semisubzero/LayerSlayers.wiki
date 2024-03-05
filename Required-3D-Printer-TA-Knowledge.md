@@ -1,0 +1,25 @@
+- All information covered in 3D printing workshop
+- Printer Mechanics
+	- Reassemble printer from parts
+	- Knowledge of all major components and their functions (heater block, heatbreak, heatsink, sensors, belts)
+	- Hotend assembly
+		- Clearing clogs
+		- Cleaning hardened filament
+	- General diagnosis and investigative skills
+- Printer Electronics
+	- Working knowledge of low voltage electronics
+		- ohms law
+		- using a multimeter
+	- Understands how heater block accepts power to heat up
+	- Understands how a thermistor measures temperature
+	- PID Tuning
+- Printer Firmware
+	- How to update Prusa and TAZ firmware
+	- Working knowledge of Marlin and its functionality
+	- Most common GCode commands
+- Filament Properties
+	- Knowledge of printing properties of commonly used filaments (PLA, PETG, ABS, TPU)
+		- Glass transition point
+		- Printing temperature
+		- Bed temperature
+		- Methods of smoothing layer lines
